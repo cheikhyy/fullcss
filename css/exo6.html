@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice 6 - Positionnement</title>
+    <link rel="stylesheet" href="css/exo6.css">
+</head>
+<body>
+    <div class="instructions">
+        <h2>Instructions :</h2>
+        <ol>
+            <li>Le conteneur doit être positionné relativement</li>
+            <li>La boîte rouge doit être positionnée en absolu</li>
+            <li>Place la boîte rouge en haut à droite du conteneur</li>
+            <li>La boîte verte doit être en bas à gauche</li>
+            <li>La boîte bleue doit rester dans le flux normal</li>
+        </ol>
+    </div>
+    
+    <div class="container">
+        <div class="box blue">Bleu (normal)</div>
+        <div class="box red">Rouge (absolute)</div>
+        <div class="box green">Vert (absolute)</div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+/* EXERCICE 6 : POSITIONNEMENT */
+
+/* 1. Le conteneur doit être positionné relativement */
+
+/* 2. La boîte rouge doit être positionnée en absolu */
+
+/* 3. Place la boîte rouge en haut à droite */
+
+/* 4. La boîte verte doit être en bas à gauche */
+
+/* 5. La boîte bleue doit rester dans le flux normal */
+
+
+/* Styles de base */
+.container {
+    width: 500px;
+    height: 300px;
+    border: 3px solid #333;
+    padding: 20px;
+    margin: 30px auto;
+}
+
+.box {
+    width: 100px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.blue {
+    background-color: #3498db;
+}
+
+.red {
+    background-color: #e74c3c;
+}
+
+.green {
+    background-color: #2ecc71;
+}

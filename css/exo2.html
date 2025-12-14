@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice 2 - Box Model</title>
+    <link rel="stylesheet" href="css/exo2.css">
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">Boîte 1</div>
+        <div class="box box2">Boîte 2</div>
+        <div class="box box3">Boîte 3</div>
+    </div>
+    
+    <div class="instructions">
+        <h2>Instructions :</h2>
+        <ol>
+            <li>Toutes les boîtes doivent avoir un fond gris clair</li>
+            <li>Boîte 1 : Ajoute 20px de marge tout autour</li>
+            <li>Boîte 2 : Ajoute 30px de padding à l'intérieur</li>
+            <li>Boîte 3 : Ajoute une bordure rouge de 3px</li>
+            <li>Ajoute 10px d'espace entre chaque boîte</li>
+        </ol>
+    </div>
+</body>
+</html>
+
+
+
+/* EXERCICE 2 : BOX MODEL */
+
+/* 1. Toutes les boîtes doivent avoir un fond gris clair */
+
+/* 2. Boîte 1 : 20px de marge tout autour */
+
+/* 3. Boîte 2 : 30px de padding à l'intérieur */
+
+/* 4. Boîte 3 : bordure rouge de 3px */
+
+/* 5. Ajoute 10px d'espace entre chaque boîte */
+
+/* Styles de base (ne pas modifier) */
+.container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.box {
+    width: 150px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
